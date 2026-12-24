@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+feedparser
+requests
+beautifulsoup4
+trafilatura
+groq
+python-dotenv

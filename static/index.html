@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechDaily AI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <!-- Markdown rendering and HTML sanitization -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>TechDaily AI</h1>
+            <p>Your daily technology news, explained simply.</p>
+        </header>
+
+        <main>
+
+            <button id="newsBtn" onclick="getTodayNews()">
+                Today's News
+            </button>
+
+            <div id="status"></div>
+
+            <section id="newsSection" hidden>
+
+                <h2>Today's Headlines</h2>
+
+                <div id="newsList"></div>
+
+            </section>
+
+            <section id="explanationSection" hidden>
+
+                <h2 id="articleTitle"></h2>
+
+                <div id="explanation"></div>
+
+                <a id="originalLink"
+                   href="#"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Read Original Article
+                </a>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Powered by TechCrunch and AI</p>
+        </footer>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
